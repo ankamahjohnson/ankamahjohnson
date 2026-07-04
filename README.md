@@ -25,7 +25,7 @@
 
 ✿ &nbsp;**Consistency & Curiosity** — Always learning, experimenting and pushing boundaries. Currently mastering full-stack technologies to deliver complete solutions.
 
-✿ &nbsp;Open to **frontend collaborations, remote opportunities, and international projects.**
+✿ &nbsp;Open to **frontend role collaborations.**
 
 <br/>
 
@@ -73,7 +73,7 @@ Repos Per Language Chart
 ---
 
 ## 📫 Connect With Me
-Open to **frontend developer roles and collaborations**
+Open to **frontend collaborations, remote opportunities, and international projects.**
 <p align="center">
   <a href="mailto:mr.ankamahjohnson@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
