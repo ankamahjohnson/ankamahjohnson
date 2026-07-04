@@ -25,7 +25,7 @@
 
 ✿ &nbsp;**Consistency & Curiosity** — Always learning, experimenting and pushing boundaries. Currently mastering full-stack technologies to deliver complete solutions.
 
-✿ &nbsp;Open to **frontend role collaborations**
+✿ &nbsp;Open to **frontend collaborations, remote opportunities, and international projects.**
 
 <br/>
 
