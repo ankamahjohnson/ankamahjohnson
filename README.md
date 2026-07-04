@@ -19,11 +19,11 @@
 <img align="center" alt="Coding" width="450" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 
-✿ &nbsp;**Creative Problem Solving** —Turning ideas into interactive experiences. Obsessed with clean, modern interfaces and a functional product.
+✿ &nbsp;**Creative Problem Solving** —Turning ideas into interactive, user-centered experiences. Obsessed with clean architecture and pixel-perfect interfaces.
 
-✿ &nbsp;**Design Intuition** — UI-focused frontend developer. I build things that look good and work well
+✿ &nbsp;**Design Intuition** — Building beautiful, functional products that users love.
 
-✿ &nbsp;**Consistency & Curiosity** — Always building. Always learning. I explore, experiment and figure things out. Currently expanding into **full-stack development** to solve bigger problems.
+✿ &nbsp;**Consistency & Curiosity** — Always learning, experimenting and pushing boundaries. Currently mastering full-stack technologies to deliver complete solutions.
 
 ✿ &nbsp;Open to **frontend role collaborations**
 
