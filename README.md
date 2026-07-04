@@ -73,7 +73,7 @@ Repos Per Language Chart
 ---
 
 ## 📫 Connect With Me
-Open to **frontend collaborations, remote opportunities, and international projects.**
+Let’s build something meaningful together wherever you are in the world.
 <p align="center">
   <a href="mailto:mr.ankamahjohnson@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
