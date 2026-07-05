@@ -11,7 +11,7 @@
 <br/>
 
 <p align="center">
-  <i>I am a self-taught Frontend Developer based in Accra, Ghana, passionate about building clean, responsive, and modern web interfaces. With a strong foundation in HTML, CSS, JavaScript and React, and currently expanding into full-stack development.</i>
+  <i>I am a self-taught Frontend Developer with a background in Renewable Energy Engineering, based in Accra, Ghana, passionate about building clean, responsive, and modern web interfaces. With a strong foundation in HTML, CSS, JavaScript and React, and currently expanding into full-stack development.</i>
 </p>
 
 ---
