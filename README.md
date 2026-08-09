@@ -1,7 +1,8 @@
 # ankamahjohnson
 
 <p align="center">
-  <b>Frontend Developer</b> &nbsp;|&nbsp; Accra, Ghana 🇬🇭
+  <b>Frontend Developer & UX Designer</b> 
+  &nbsp;|&nbsp; Accra, Ghana 🇬🇭
 </p>
 
 <p align="center">
