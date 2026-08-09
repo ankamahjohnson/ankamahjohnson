@@ -14,7 +14,7 @@
   <i>I am self-taught Frontend Developer and certified UX 
   Designer based in Accra, Ghana. I build clean, 
   responsive and modern web interfaces with a strong 
-  foundation in HTML, CSS and JavaScript — and I design 
+  foundation in HTML, CSS, JavaScript and React — and I design 
   the experiences behind them using UX principles and 
   Figma. Currently expanding into full-stack 
   development to deliver complete digital solutions.</i>
