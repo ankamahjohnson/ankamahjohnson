@@ -95,10 +95,9 @@ Repos Per Language Chart
 
 
 ## 🏆 Certifications
-
 <p align="center">
+  <img src="https://img.shields.io/badge/Google%20UI%2FUX%20Design-Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" />
   <img src="https://img.shields.io/badge/Frontend%20Developer-1Million%20Coders-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Google%20UX%20Design-Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" />
 </p>
 
 ## 📫 Connect With Me
