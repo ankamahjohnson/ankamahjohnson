@@ -82,7 +82,7 @@ Repos Per Language Chart
   <br/><br/>
 </p>
 
-## 🏆 Certifications
+
 ## 🏆 Certifications
 
 <p align="center">
