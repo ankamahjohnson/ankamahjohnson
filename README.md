@@ -39,7 +39,7 @@
 > *"I didn't come from a computer science background. I came from curiosity and consistency."*
 ---
 
-## 🛠️ Skills & Technologies 
+
 ## 🛠️ Skills & Technologies
 
 <p align="center">
