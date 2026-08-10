@@ -1,7 +1,7 @@
 # ankamahjohnson
 
 <p align="center">
-  <b>Frontend Developer & UX Designer</b> 
+  <b>Frontend Developer & UI/UX Designer</b> 
   &nbsp;|&nbsp; Accra, Ghana 🇬🇭
 </p>
 
@@ -12,7 +12,7 @@
 <br/>
 
 <p align="center">
-  <i>I am a Frontend Developer and certified UX 
+  <i>I am a Frontend Developer and certified UI/UX 
   Designer based in Accra, Ghana. I build clean, 
   responsive and modern web interfaces with a strong 
   foundation in HTML, CSS, JavaScript and React — and I design 
@@ -51,7 +51,7 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-<p align="center"><b>🎨 Design & UX</b></p>
+<p align="center"><b>🎨 Design & UI/UX</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
   <img src="https://img.shields.io/badge/Adobe%20XD-FF61F6?style=for-the-badge&logo=adobe-xd&logoColor=white" />
