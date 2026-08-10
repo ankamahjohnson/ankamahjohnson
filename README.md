@@ -12,7 +12,7 @@
 <br/>
 
 <p align="center">
-  <i>I am self-taught Frontend Developer and certified UX 
+  <i>I am a Frontend Developer and certified UX 
   Designer based in Accra, Ghana. I build clean, 
   responsive and modern web interfaces with a strong 
   foundation in HTML, CSS, JavaScript and React — and I design 
