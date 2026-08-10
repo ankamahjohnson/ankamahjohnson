@@ -30,7 +30,10 @@
 
 ✿ &nbsp;**Design Intuition** — Building beautiful, functional products that users love.
 
-✿ &nbsp;**Consistency & Curiosity** — Always learning, experimenting and pushing boundaries. Currently mastering full-stack technologies to deliver complete solutions.
+✿ &nbsp;**Consistency & Curiosity** — Always learning, 
+experimenting and pushing boundaries. Currently 
+mastering React and full-stack technologies to 
+deliver complete digital solutions.
 
 ✿ &nbsp;Open to **frontend collaborations, remote opportunities, and international projects.**
 
