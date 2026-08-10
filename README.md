@@ -49,10 +49,14 @@
 
 ## 🎨 Design & UX
 
+## 🎨 Design & UX
+
 <p align="center">
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/UX%20Design-Google%20Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Adobe%20XD-FF61F6?style=for-the-badge&logo=adobe-xd&logoColor=white" />
 </p>
+
+---
 
 
 A GitHub Activity Graph
